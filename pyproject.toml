@@ -1,0 +1,15 @@
+[project]
+name = "oiioii-auto-sign"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.57.0",
+    "pyside6>=6.10.1",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.18.0",
+]
